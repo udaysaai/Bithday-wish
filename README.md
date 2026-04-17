@@ -17,7 +17,7 @@ A beautiful, responsive, and interactive birthday card web application built wit
 ### Prerequisites
 
 - Node.js 14.0 or later
-- npm or yarn
+- npm or yar
 
 ### Installation
 
