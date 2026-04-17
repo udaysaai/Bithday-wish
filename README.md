@@ -58,6 +58,9 @@ yarn dev
 To add custom memories, edit the `memories` array in the `src/components/MemoryTree.tsx` file:
 
 ```typescript
+
+
+
 const memories = [
   {
     id: 1,
